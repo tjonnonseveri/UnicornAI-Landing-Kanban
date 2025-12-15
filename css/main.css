@@ -1,0 +1,58 @@
+@import url("https://fonts.googleapis.com/css2?family=ADLaM+Display&family=Big+Shoulders:opsz,wght@10..72,100..900&family=Chango&family=DM+Serif+Display:ital@0;1&family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kumbh+Sans:wght,YOPQ@100..900,300&family=League+Spartan:wght@100..900&family=Lexend+Deca:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Public+Sans:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=ADLaM+Display&family=Big+Shoulders:opsz,wght@10..72,100..900&family=Chango&family=DM+Serif+Display:ital@0;1&family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kumbh+Sans:wght,YOPQ@100..900,300&family=League+Spartan:wght@100..900&family=Lexend+Deca:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Public+Sans:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap");
+
+:root {
+	--Dark-Pink: #9260e8;
+	--Cyan-Blue: #48d0b7;
+	--Mirage-Black: #3a3a3a;
+	--Charm-Pink: #cf468d;
+	--Light-Grey: #a2a2a2;
+	--Poppins: "Poppins";
+	--ADLaM-Display: "ADLaM Display";
+}
+
+* {
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+}
+
+header {
+	display: flex;
+	justify-content: space-between;
+	background-color: var(--Dark-Pink);
+	font-family: var(--Poppins);
+	color: white;
+	padding: 31px 24px;
+}
+
+.logoM {
+	font-family: var(--ADLaM-Display);
+	color: white;
+}
+
+.menu {
+	display: none;
+}
+
+.nav-links {
+	flex-direction: column;
+}
+
+.nav-links a {
+	box-sizing: border-box;
+	display: block;
+}
+
+a {
+	text-decoration: none;
+	color: white;
+	font-weight: 700;
+	font-style: bold;
+	font-size: 16px;
+}
